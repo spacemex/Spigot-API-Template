@@ -1,0 +1,7 @@
+name: '${plugin_name}'
+prefix: '[${plugin_name}]'
+main: '${entry_point}'
+version: '${plugin_version}'
+api-version: '${api}'
+author: ""
+description: ""
